@@ -1,73 +1,53 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Times New Roman", Times, Georgia, serif;
-  --font-display: "Times New Roman", Times, Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Bebas Neue", "Plus Jakarta Sans", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
 @layer base {
   html {
-    font-size: 17px;
+    font-size: 16px;
     scroll-behavior: smooth;
     scroll-padding-top: 5.5rem;
   }
 
-  @media (min-width: 768px) {
-    html {
-      font-size: 18px;
-    }
-  }
-
   body {
-    font-family: "Times New Roman", Times, Georgia, serif;
-    font-size: 1.05rem;
-    line-height: 1.65;
-    background-color: #060608;
+    font-family: var(--font-sans);
+    background-color: #080808;
     color: #f4f4f5;
     overflow-x: hidden;
   }
-
-  h1, h2, h3, h4 {
-    font-family: "Times New Roman", Times, Georgia, serif;
-    letter-spacing: -0.01em;
-  }
 }
 
-/* Subtle obsidian grid background */
-.bg-grid-pattern {
-  background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
-  background-size: 48px 48px;
+.font-cinema {
+  font-family: "Bebas Neue", "Plus Jakarta Sans", sans-serif;
+  letter-spacing: 0.04em;
 }
 
-/* Keyframe animations */
+/* Hide scrollbar for Netflix horizontal carousels while preserving scrollability */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
 @keyframes floatSlow {
   0%, 100% {
     transform: translateY(0px) translateX(0px);
   }
   50% {
-    transform: translateY(-14px) translateX(8px);
-  }
-}
-
-@keyframes gradientFlow {
-  0% {
-    background-position: 0% 50%;
-  }
-  50% {
-    background-position: 100% 50%;
-  }
-  100% {
-    background-position: 0% 50%;
+    transform: translateY(-12px) translateX(8px);
   }
 }
 
 @keyframes roleFadeIn {
   from {
     opacity: 0;
-    transform: translateY(6px);
+    transform: translateY(8px);
   }
   to {
     opacity: 1;
@@ -75,17 +55,47 @@
   }
 }
 
+@keyframes netflixRibbon {
+  0% {
+    transform: scale(0.82);
+    opacity: 0;
+    letter-spacing: 0.25em;
+  }
+  45% {
+    transform: scale(1.03);
+    opacity: 1;
+    letter-spacing: 0.14em;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+    letter-spacing: 0.12em;
+  }
+}
+
+@keyframes pulseBar {
+  0%, 100% {
+    opacity: 0.72;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
 .animate-float-slow {
   animation: floatSlow 9s ease-in-out infinite;
 }
 
-.animate-gradient-text {
-  background-size: 200% 200%;
-  animation: gradientFlow 7s ease infinite;
-}
-
 .animate-role-in {
   animation: roleFadeIn 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-netflix-intro {
+  animation: netflixRibbon 1.15s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-pulse-bar {
+  animation: pulseBar 2.8s ease-in-out infinite;
 }
 
 @keyframes spinSlow {
@@ -101,25 +111,20 @@
   animation: spinSlow 14s linear infinite;
 }
 
-/* 3D card perspective helpers */
-.perspective-1000 {
-  perspective: 1000px;
-}
-
-/* Custom crimson scrollbar */
+/* Custom Netflix-red scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #060608;
+  background: #080808;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(220, 38, 38, 0.42);
+  background: rgba(229, 9, 20, 0.45);
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(239, 68, 68, 0.65);
+  background: rgba(229, 9, 20, 0.75);
 }

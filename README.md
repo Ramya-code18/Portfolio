@@ -1,14 +1,14 @@
-# Ramya K — Personal Portfolio
+# Ramya K — Netflix-Inspired Developer Portfolio
 
-A modern, interactive portfolio built with **React**, **Vite**, and **Tailwind CSS** in a crimson-red and obsidian-black theme.
+A cinematic, Netflix-inspired personal portfolio built with **React**, **Vite**, and **Tailwind CSS** (`#080808` / `#111111` dark canvas with `#E50914` red accents).
 
 ## Highlights
-- **Interactive Hero & Terminal (`ramya.py`)**: Switch between a clickable profile card (with full details modal) and an interactive terminal.
-- **Role-Lens Explorer**: Explore projects and skills from the perspective of a Data Scientist, AI/ML Builder, or Full-Stack Developer.
-- **Click-to-Reveal Project Showcase**: Custom project cover artwork with interactive sandboxes inside each project modal (*Study Sphere*, *BugFlow*, *EcoEar*, *MilkSense*, *ML Data Processing & Prediction Dashboard*, *Real Estate Lead Generation System*).
-- **Interactive Skills Explorer**: Click any skill badge to highlight where it was applied across projects and internships.
+- **Animated Intro & "Who's Watching?" Profile Gate**: Features an animated entrance and four interactive viewer profiles (*About Me*, *Developer*, *My Projects*, *My Journey*) that route directly to each section.
+- **Featured Original Hero**: Bold typography, professional headline, downloadable PDF resume, clickable profile poster modal, and an interactive `ramya.py` terminal toggle.
+- **Netflix-Style Horizontal Project Carousels**: Smooth scrolling rows (*Featured Originals* & *More Applied Builds*) with hover-reveal project details, GitHub links, and interactive sandboxes inside each project modal.
+- **My Skills Universe**: Organized across 6 disciplines (*Programming Languages*, *Frontend Development*, *Backend Development*, *Database Management*, *Tools & Technologies*, *Soft Skills*) with live project-application cross-highlighting.
+- **Education Timeline & My Journey**: Academic & certification timeline plus season/episode cards for internships and career milestones.
 - **Attached PDF Resume**: Includes a downloadable single-page PDF resume (`public/Ramya_K_Resume.pdf`) generated via `scripts/generate-resume.mjs`.
-- **Sparkling Cursor & `Ctrl+K` Quick Jump**: Custom canvas sparkle trail and keyboard-accessible command palette.
 
 ## Tech Stack
 - **Frontend:** React 19, Vite 6, Tailwind CSS v4, Lucide Icons
@@ -25,9 +25,6 @@ npm run dev
 
 # Build for production
 npm run build
-
-# Regenerate PDF resume after editing scripts/generate-resume.mjs
-npm run generate:resume
 ```
 
 ## Contact

@@ -59,11 +59,22 @@ export default function CommandPalette({ open, onClose, onSelectProject }) {
       {
         id: 'sec-experience',
         group: 'Navigate',
-        label: 'Go to Internships & Certifications',
-        hint: '#experience',
+        label: 'Go to Education & Certifications',
+        hint: '#education',
         icon: Compass,
         run: () => {
-          document.getElementById('experience')?.scrollIntoView({ behavior: 'smooth' });
+          document.getElementById('education')?.scrollIntoView({ behavior: 'smooth' });
+          onClose();
+        },
+      },
+      {
+        id: 'sec-journey',
+        group: 'Navigate',
+        label: 'Go to My Journey & Internships',
+        hint: '#journey',
+        icon: Compass,
+        run: () => {
+          document.getElementById('journey')?.scrollIntoView({ behavior: 'smooth' });
           onClose();
         },
       },
