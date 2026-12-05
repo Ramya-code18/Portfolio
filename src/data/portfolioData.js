@@ -26,6 +26,12 @@ export const profile = {
   instagram: '', // Optional: add your Instagram URL here anytime
   resumePath: '/Ramya_K_Resume.pdf',
   avatarPath: '/ramya-profile.jpg',
+  dollPath: '/ramya-doll.jpg',
+  dollGreetings: [
+    "Hey there! I'm Ramya — pick a profile to explore my portfolio!",
+    "Curious about Study Sphere or BugFlow? Click 'My Projects'!",
+    "Want to see my skills & internships? Choose 'Developer' or 'My Journey'!",
+  ],
 };
 
 export const viewerProfiles = [

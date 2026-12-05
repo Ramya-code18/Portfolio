@@ -47,3 +47,4 @@ export default function IntroLoader({ onDone }) {
     </div>
   );
 }
+
