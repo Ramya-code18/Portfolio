@@ -267,7 +267,7 @@ export const education = {
   degree: 'Bachelor of Technology (B.Tech)',
   department: 'Computer Science and Business Systems (CSBS)',
   status: 'Currently in 3rd Year',
-  cgpa: '8.29/10',
+  cgpa: '8.34/10',
   location: 'Rajapalayam, Tamil Nadu, India',
   focus: [
     'Programming & Software Engineering',

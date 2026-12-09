@@ -265,7 +265,7 @@ doc
   .font('Helvetica-Bold')
   .fontSize(9.2)
   .fillColor(COLORS.black)
-  .text('CGPA: 8.29/10', leftX, doc.y);
+  .text('CGPA: 8.34/10', leftX, doc.y);
 
 // ===== ACHIEVEMENTS =====
 sectionHeader('ACHIEVEMENTS');
