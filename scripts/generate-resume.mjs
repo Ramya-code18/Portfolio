@@ -106,10 +106,10 @@ doc.y = cy + 14;
 sectionHeader('SKILLS');
 
 const skillRows = [
-  ['Programming Languages:', 'C, C++, Java, Python, JavaScript, SQL'],
-  ['Web & Full-Stack:', 'HTML, CSS, React.js, Tailwind CSS, Node.js, Express.js, FastAPI, PHP'],
+  ['Programming Languages:', 'C, C++, Python, SQL'],
+  ['Web & Full-Stack:', 'HTML, CSS, Node.js'],
   ['Data Science & AI/ML:', 'NumPy, Pandas, Matplotlib, Scikit-learn, XGBoost, NLP Fundamentals, Data Preprocessing'],
-  ['Databases & Tools:', 'PostgreSQL, SQLite, SQLAlchemy, Streamlit, Joblib, VS Code, Git, GitHub'],
+  ['Databases & Tools:', 'PostgreSQL, Streamlit, Joblib, VS Code, Git, GitHub'],
 ];
 
 const valueColX = leftX + 145;
