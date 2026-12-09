@@ -109,7 +109,9 @@ export default function ProfileModal({ open, onClose }) {
             <p className="text-sm text-zinc-300">
               {education.degree} in {education.department}
             </p>
-            <p className="text-xs text-rose-300">{education.status}</p>
+            <p className="text-xs text-rose-300">
+              {education.status} · CGPA: {education.cgpa}
+            </p>
           </div>
 
           <div className="rounded-2xl p-4 bg-white/[0.03] border border-white/10 space-y-2">

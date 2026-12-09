@@ -141,6 +141,19 @@ export default function ContactSection() {
               </div>
             </a>
 
+            <div className="rounded-xl p-5 bg-[#121212] border border-white/10 flex items-center justify-between gap-4">
+              <div>
+                <p className="text-xs font-mono uppercase tracking-wider text-zinc-400">Phone</p>
+                <a
+                  href={`tel:${profile.phone.replace(/\s+/g, '')}`}
+                  className="text-sm sm:text-base font-semibold text-white hover:text-red-300 transition-colors"
+                >
+                  {profile.phone}
+                </a>
+              </div>
+              <span className="text-xs font-mono text-zinc-400">{profile.location}</span>
+            </div>
+
             {profile.instagram && (
               <a
                 href={profile.instagram}

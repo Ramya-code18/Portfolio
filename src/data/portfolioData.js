@@ -11,7 +11,8 @@ export const profile = {
     'Full-Stack Builder',
   ],
   yearBadge: '3rd Year B.Tech · Computer Science & Business Systems',
-  location: 'Tamil Nadu, India',
+  location: 'Rajapalayam, Tamil Nadu, India',
+  phone: '+91 7418738393',
   workPreference: 'Remote & India Opportunities',
   availability:
     'Open to internships, collaborative projects, hackathons, and entry-level opportunities.',
@@ -314,11 +315,12 @@ export const additionalProjects = [
 ];
 
 export const education = {
-  institution: 'Ramco Institute of Technology',
+  institution: 'Ramco Institute of Technology, Rajapalayam',
   degree: 'Bachelor of Technology (B.Tech)',
   department: 'Computer Science and Business Systems (CSBS)',
   status: 'Currently in 3rd Year',
-  location: 'Tamil Nadu, India',
+  cgpa: '8.29/10',
+  location: 'Rajapalayam, Tamil Nadu, India',
   focus: [
     'Programming & Software Engineering',
     'Data Science & Analytics',
@@ -352,9 +354,9 @@ export const internships = [
     episode: 'EP 03',
     organization: 'Oasis Infobyte',
     role: 'Web Development Internship',
-    mode: 'Online',
+    mode: 'Online · July 2025 – Aug 2025',
     highlight:
-      'Built responsive web interfaces and strengthened foundational frontend and full-stack development skills.',
+      'Designed and developed responsive web pages and a personal portfolio using HTML, CSS, and JavaScript.',
     tag: 'Web Dev',
     milestoneType: 'Web Engineering',
   },
@@ -460,7 +462,7 @@ export const skillCategories = [
     accent: 'from-[#E50914] to-red-800',
     description: 'Core languages used across coursework, algorithms, APIs, and ML workflows.',
     indicatorLabel: 'Applied in Academic & Industry Projects',
-    skills: ['Python', 'Java', 'C', 'SQL', 'JavaScript'],
+    skills: ['Python', 'Java', 'C', 'C++', 'SQL', 'JavaScript'],
   },
   {
     id: 'frontend',
@@ -506,6 +508,7 @@ export const skillCategories = [
       'Joblib',
       'NLP Fundamentals',
       'Multer',
+      'VS Code',
       'Git & GitHub',
     ],
   },

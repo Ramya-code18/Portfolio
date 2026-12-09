@@ -56,6 +56,7 @@ export default function EducationSection() {
                   <p className="text-sm text-zinc-300">
                     {education.degree} in {education.department}
                   </p>
+                  <p className="text-xs font-mono text-red-300">CGPA: {education.cgpa}</p>
                   <div className="flex flex-wrap gap-1.5 pt-2">
                     {education.focus.map((f) => (
                       <span
