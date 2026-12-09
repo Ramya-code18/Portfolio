@@ -133,8 +133,8 @@ sectionHeader('PROJECTS');
 const projects = [
   {
     title: 'Study Sphere — AI-Powered Smart Learning Platform',
-    linkText: 'GitHub',
-    linkUrl: 'https://github.com/Ramya-code18',
+    linkText: null,
+    linkUrl: null,
     bullets: [
       'Designed a centralized learning platform to manage study resources, notes, bookmarks, reminders, and academic progress.',
       'Implemented secure JWT & bcrypt authentication, study timers, streaks, revision activities, and AI flashcard exploration.',
@@ -160,16 +160,6 @@ const projects = [
       'Applied Scikit-learn modeling workflows with Joblib model serialization and SQLite persistence.',
     ],
     tools: 'Python, Streamlit, Pandas, NumPy, Matplotlib, Scikit-learn, Joblib, SQLite',
-  },
-  {
-    title: 'EcoEar & MilkSense — Applied AI & Research Initiatives',
-    linkText: null,
-    linkUrl: null,
-    bullets: [
-      'EcoEar: Conceptualized an AI-based agricultural insect monitoring workflow for sustainable early pest awareness.',
-      'MilkSense: Investigated AI and multispectral sensing signals for automated quality assessment.',
-    ],
-    tools: 'Artificial Intelligence, Multispectral Sensing, Pattern Recognition, Applied Research',
   },
 ];
 
@@ -215,10 +205,10 @@ const internships = [
     ],
   },
   {
-    role: 'Python Technology Stack Intern (Internship 7.0)',
-    org: 'Infosys Springboard (Online · Selected)',
+    role: 'Python Technology Stack Intern',
+    org: 'Infosys Springboard (Online · 1 Month)',
     bullets: [
-      'Selected for the Python Technology Stack cohort, building structured Python programming and analytical skills.',
+      'Completed a 1-month online internship in the Python Technology Stack, building structured Python programming and analytical skills.',
     ],
   },
   {
@@ -283,7 +273,7 @@ sectionHeader('ACHIEVEMENTS');
 const achievements = [
   'Certified in Introduction to Cybersecurity, Cryptography, Network Fundamentals, and Information Security — Infosys Springboard',
   'Certified in Python Programming & Technical Training (NumPy, Matplotlib, AI Tools) — Codefobe',
-  'Built hackathon and academic research concepts: EcoEar (AgriTech AI) and MilkSense (Multispectral AI Sensing)',
+  'Built hackathon and academic project concept: EcoEar (AI-based Agricultural Insect Monitoring)',
 ];
 
 for (const ach of achievements) {

@@ -22,12 +22,7 @@ function matchesFilter(project, filterId) {
     return project.id === 'study-sphere' || project.id === 'bugflow' || project.id === 'real-estate-leads';
   }
   if (filterId === 'ai') {
-    return (
-      project.id === 'bugflow' ||
-      project.id === 'ecoear' ||
-      project.id === 'milksense' ||
-      project.id === 'ml-dashboard'
-    );
+    return project.id === 'bugflow' || project.id === 'ml-dashboard';
   }
   return true;
 }
@@ -119,16 +114,18 @@ function NetflixProjectCard({ project, onOpenDetails }) {
               <Play className="w-3 h-3 fill-black" />
               Details
             </button>
-            <a
-              href={project.githubUrl}
-              target="_blank"
-              rel="noreferrer"
-              onClick={(e) => e.stopPropagation()}
-              className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded bg-white/10 hover:bg-white/20 text-zinc-100 text-xs font-medium transition-colors"
-            >
-              <Github className="w-3.5 h-3.5" />
-              Code
-            </a>
+            {project.githubUrl && (
+              <a
+                href={project.githubUrl}
+                target="_blank"
+                rel="noreferrer"
+                onClick={(e) => e.stopPropagation()}
+                className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded bg-white/10 hover:bg-white/20 text-zinc-100 text-xs font-medium transition-colors"
+              >
+                <Github className="w-3.5 h-3.5" />
+                Code
+              </a>
+            )}
             {project.liveUrl && (
               <a
                 href={project.liveUrl}
@@ -262,7 +259,7 @@ export default function ProjectsSection({ onSelectProject }) {
           <Reveal delay={60}>
             <CarouselRow
               title="Trending Now · Flagship Projects"
-              subtitle="Study Sphere, BugFlow, EcoEar, and MilkSense"
+              subtitle="Study Sphere and BugFlow"
               projects={filteredFeatured}
               onOpenDetails={onSelectProject}
             />

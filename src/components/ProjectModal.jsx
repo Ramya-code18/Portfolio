@@ -101,15 +101,21 @@ export default function ProjectModal({ project, onClose }) {
         </div>
 
         <div className="pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
-          <a
-            href={project.githubUrl}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-medium bg-white/10 hover:bg-white/15 text-white border border-white/10 transition-colors"
-          >
-            <Github className="w-4 h-4" />
-            View on GitHub
-          </a>
+          {project.githubUrl ? (
+            <a
+              href={project.githubUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-medium bg-white/10 hover:bg-white/15 text-white border border-white/10 transition-colors"
+            >
+              <Github className="w-4 h-4" />
+              View on GitHub
+            </a>
+          ) : (
+            <span className="text-xs font-mono text-zinc-400">
+              Private / Academic Project
+            </span>
+          )}
           {project.liveUrl ? (
             <a
               href={project.liveUrl}

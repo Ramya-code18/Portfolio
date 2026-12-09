@@ -108,7 +108,7 @@ export const roleLenses = [
     proofPoints: [
       'HitaSoft AI/ML Internship (Madurai · Offline)',
       'BugFlow NLP & XGBoost severity/duplicate exploration',
-      'EcoEar (AgriTech AI) & MilkSense (Multispectral AI Research)',
+      'ML Data Processing & Prediction Dashboard (Scikit-learn & Joblib)',
     ],
   },
 ];
@@ -121,8 +121,8 @@ export const highlights = [
   },
   {
     label: 'Original Projects',
-    value: '6',
-    detail: 'Full-Stack, AI/ML & Research',
+    value: '4',
+    detail: 'Full-Stack, AI/ML & Data Science',
   },
   {
     label: 'Certifications',
@@ -166,7 +166,7 @@ export const featuredProjects = [
       'Designed productivity features including study timers, daily streaks, and revision activities.',
       'Explored AI-powered flashcard functionality for active recall.',
     ],
-    githubUrl: 'https://github.com/Ramya-code18',
+    githubUrl: null,
     liveUrl: null,
   },
   {
@@ -197,58 +197,6 @@ export const featuredProjects = [
       'Engineered the end-to-end lifecycle: Report → Triage → Assign → Develop → Test → Resolve → Close.',
       'Explored duplicate issue detection and ML-based severity prediction using NLP and XGBoost.',
       'Planned GitHub and CI/CD workflow integration for seamless developer collaboration.',
-    ],
-    githubUrl: 'https://github.com/Ramya-code18',
-    liveUrl: null,
-  },
-  {
-    id: 'ecoear',
-    title: 'EcoEar',
-    subtitle: 'AI Agricultural Insect Monitoring Concept',
-    category: 'Hackathon & AgriTech AI',
-    episodeTag: 'RESEARCH · FEATURED 03',
-    status: 'Hackathon & Research',
-    statusTone: 'rose',
-    accent: 'from-rose-500/25 via-red-600/20 to-zinc-900/40',
-    imagePath: '/projects/ecoear.jpg',
-    summary:
-      'An AI-based agricultural insect monitoring concept focused on supporting sustainable farming through intelligent early detection and environmental pattern awareness.',
-    techStack: [
-      'Artificial Intelligence',
-      'Pattern Recognition',
-      'AgriTech Concept',
-      'Problem Solving',
-    ],
-    contributions: [
-      'Conceptualized an AI-assisted monitoring workflow tailored to agricultural pest awareness.',
-      'Explored how intelligent sensing can support timely, eco-conscious crop protection decisions.',
-      'Presented and refined the concept through hackathon and academic innovation initiatives.',
-    ],
-    githubUrl: 'https://github.com/Ramya-code18',
-    liveUrl: null,
-  },
-  {
-    id: 'milksense',
-    title: 'MilkSense',
-    subtitle: 'AI & Multispectral Sensing Research',
-    category: 'Applied AI Research',
-    episodeTag: 'RESEARCH · FEATURED 04',
-    status: 'Research Project',
-    statusTone: 'crimson',
-    accent: 'from-red-700/25 via-rose-500/20 to-zinc-900/40',
-    imagePath: '/projects/milksense.jpg',
-    summary:
-      'An AI and multispectral sensing research project exploring how sensor signals and machine learning models can work together for intelligent quality analysis.',
-    techStack: [
-      'Artificial Intelligence',
-      'Multispectral Sensing',
-      'Data Analysis',
-      'Applied Research',
-    ],
-    contributions: [
-      'Investigated multispectral data patterns alongside machine learning analysis techniques.',
-      'Explored structured research workflows for accurate, non-destructive quality assessment.',
-      'Collaborated on framing practical engineering applications from academic sensing concepts.',
     ],
     githubUrl: 'https://github.com/Ramya-code18',
     liveUrl: null,
@@ -343,12 +291,12 @@ export const internships = [
   {
     episode: 'EP 02',
     organization: 'Infosys Springboard',
-    role: 'Internship 7.0 — Python Technology Stack',
-    mode: 'Online · Selected',
+    role: 'Python Technology Stack Internship',
+    mode: 'Online · 1 Month',
     highlight:
-      'Selected for the Python Technology Stack cohort, strengthening Python engineering and structured problem-solving.',
+      'Completed a 1-month online internship in the Python Technology Stack, strengthening Python engineering and structured problem-solving.',
     tag: 'Python Stack',
-    milestoneType: 'Selected Cohort',
+    milestoneType: '1-Month Internship',
   },
   {
     episode: 'EP 03',
@@ -390,9 +338,9 @@ export const journeyMilestones = [
   {
     phase: 'Season 3 · AI/ML & Research',
     title: 'Applied Machine Learning & Hackathons',
-    place: 'HitaSoft (Madurai) · EcoEar · MilkSense',
+    place: 'HitaSoft (Madurai) · BugFlow · EcoEar',
     detail:
-      'Explored offline AI/ML training, Streamlit ML dashboards, FastAPI + NLP/XGBoost in BugFlow, and multispectral/AgriTech research.',
+      'Explored offline AI/ML training, Streamlit ML dashboards, FastAPI + NLP/XGBoost in BugFlow, and AgriTech hackathon concepts.',
   },
   {
     phase: 'Season 4 · Next Chapter',
@@ -441,11 +389,6 @@ export const hackathonHighlights = [
     name: 'EcoEar',
     description: 'AI-based agricultural insect monitoring concept.',
     badge: 'AgriTech AI',
-  },
-  {
-    name: 'MilkSense',
-    description: 'AI and multispectral sensing research project.',
-    badge: 'Research',
   },
   {
     name: 'Study Sphere',
